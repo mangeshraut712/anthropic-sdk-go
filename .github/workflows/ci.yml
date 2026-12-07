@@ -88,8 +88,8 @@ jobs:
 
       - name: Determine base SHA
         run: |
-          git rev-parse --verify '06b58418d568dbb9b59bdd7a8b9fef740c584d61^{commit}'
-          echo "BASE_SHA=06b58418d568dbb9b59bdd7a8b9fef740c584d61" >> "$GITHUB_ENV"
+          git rev-parse --verify '2b4b2eb09ab14854ad791a1e7a7d3c5fac15cda2^{commit}'
+          echo "BASE_SHA=2b4b2eb09ab14854ad791a1e7a7d3c5fac15cda2" >> "$GITHUB_ENV"
 
       - name: Download the base commit's files
         if: env.BASE_SHA != ''
